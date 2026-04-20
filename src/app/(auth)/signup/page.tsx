@@ -49,7 +49,7 @@ export default function SignupPage() {
         }
       });
 
-      router.push("/dashboard/chat");
+      router.push("/chat");
     } catch (error: any) {
       toast({ variant: "destructive", title: "Signup Failed", description: error.message });
     } finally {

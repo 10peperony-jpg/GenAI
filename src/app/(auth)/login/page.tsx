@@ -25,7 +25,7 @@ export default function LoginPage() {
     setIsLoading(true);
     try {
       await signInWithEmailAndPassword(auth, email, password);
-      router.push("/dashboard/chat");
+      router.push("/chat");
     } catch (error: any) {
       toast({
         variant: "destructive",

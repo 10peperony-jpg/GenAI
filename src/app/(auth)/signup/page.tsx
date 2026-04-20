@@ -75,7 +75,7 @@ export default function SignupPage() {
         }
       }, { merge: true });
 
-      router.push("/dashboard/chat");
+      router.push("/chat");
     } catch (error: any) {
       toast({ variant: "destructive", title: "Google Sign-In Error", description: error.message });
     }

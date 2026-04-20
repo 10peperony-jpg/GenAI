@@ -41,7 +41,7 @@ export default function LoginPage() {
     const provider = new GoogleAuthProvider();
     try {
       await signInWithPopup(auth, provider);
-      router.push("/dashboard/chat");
+      router.push("/chat");
     } catch (error: any) {
       toast({
         variant: "destructive",

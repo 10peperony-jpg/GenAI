@@ -39,10 +39,10 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
   }
 
   const navItems = [
-    { label: "AI Chat", icon: MessageSquare, href: "/dashboard/chat" },
-    { label: "Image Generation", icon: ImageIcon, href: "/dashboard/imagegen" },
-    { label: "Storage", icon: HardDrive, href: "/dashboard/storage" },
-    { label: "Settings", icon: Settings, href: "/dashboard/settings" },
+    { label: "AI Chat", icon: MessageSquare, href: "/chat" },
+    { label: "Image Generation", icon: ImageIcon, href: "/imagegen" },
+    { label: "Storage", icon: HardDrive, href: "/storage" },
+    { label: "Settings", icon: Settings, href: "/settings" },
   ];
 
   return (
